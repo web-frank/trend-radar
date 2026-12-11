@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Trend Radar</title>
+  <meta name="description" content="Swipe through startups, news, trends and GitHub repos, then reflect on insights, goals and quotes. A personal trend radar that learns what you like.">
+  <meta name="theme-color" content="#f5f6f8">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Trend Radar">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/favicon.png" type="image/png">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="stylesheet" href="styles.css">
+  <script>try{var savedTheme=localStorage.getItem('trendradar.theme');if(savedTheme)document.documentElement.dataset.theme=savedTheme;}catch(e){}</script>
+</head>
+<body>
+  <div class="app">
+    <header class="top">
+      <div class="top-row">
+        <h1 id="title" data-i18n="sec.swipe">Swipe</h1>
+        <span id="counter" class="counter" aria-live="polite"></span>
+        <div class="top-actions">
+          <button id="undoBtn" class="icon-btn" title="Undo last swipe" aria-label="Undo last swipe" data-i18n-title="top.undo" data-icon="undo"></button>
+          <button id="filterBtn" class="icon-btn" title="Filters" aria-label="Filters" data-i18n-title="top.filters" data-icon="sliders"><span class="dot" hidden></span></button>
+        </div>
+      </div>
+      <div id="demoBanner" class="demo-banner" hidden><span data-i18n="demo.banner">Demo data: swipes are stored in this browser only</span><button id="demoClose" class="icon-btn ghost sm" aria-label="Close" data-i18n-title="top.close" data-icon="x"></button></div>
+      <div id="presets" class="chips" hidden></div>
+    </header>
+
+    <main id="view" class="view"></main>
+
+    <nav class="tabs" aria-label="Sections">
+      <button data-section="swipe" class="active"><span data-icon="layers"></span><em data-i18n="tab.swipe">Swipe</em></button>
+      <button data-section="insight"><span data-icon="sparkle"></span><em data-i18n="tab.insight">Reflection</em></button>
+      <button data-section="base"><span data-icon="archive"></span><em data-i18n="tab.base">Base</em></button>
+      <button data-section="settings"><span data-icon="gear"></span><em data-i18n="tab.settings">Settings</em></button>
+    </nav>
+  </div>
+
+  <div id="sheetBackdrop" class="sheet-backdrop" hidden></div>
+  <section id="sheet" class="sheet" hidden role="dialog" aria-modal="true"></section>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="i18n.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

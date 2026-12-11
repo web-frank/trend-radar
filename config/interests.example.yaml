@@ -1,0 +1,84 @@
+# Copy to config/interests.yaml and tune for your taste (the real file is git-ignored).
+# Read by collector/curate.py for the default, LLM-free ranking:
+#
+#   score = freshness x source_weight x topic_weight x keyword_boost x popularity x multi_source x region_weight
+#
+# Items matching a stopword are dropped. Weight 0 mutes a source or region.
+
+# Language of cards. Only used by the optional LLM step (translation / summaries).
+language: en
+timezone: UTC
+
+# Region codes used in sources.json -> labels shown on cards.
+regions:
+  world: World
+  ru: Russia
+  eu: Europe
+  us: US
+  asia: Asia
+  africa: Africa
+  latam: LatAm
+  mena: MENA
+
+# Optional multiplier per region code (default 1.0).
+region_weights:
+  world: 1.0
+  us: 1.0
+  eu: 1.0
+  asia: 1.0
+  ru: 0.9
+
+# Cards per feed (temka / news / trend / repo) in one run: a number for all feeds,
+# or a map such as {temka: 15, news: 10, trend: 8, repo: 10}.
+daily_limit: 12
+
+# Topics: any keyword hit gives the item the topic's weight (the best match wins, extra matches add a little).
+# Short words (<= 3 letters, e.g. "ai") must match as a whole word; longer ones also match word endings ("agent" -> "agents").
+topics:
+  - id: ai
+    weight: 1.4
+    keywords: [ai, llm, agent, gpt, model, openai, anthropic]
+  - id: saas
+    weight: 1.2
+    keywords: [saas, b2b, subscription, crm, analytics]
+  - id: marketing
+    weight: 1.1
+    keywords: [seo, content, marketing, growth, ads]
+  - id: developer-tools
+    weight: 1.3
+    keywords: [cli, sdk, devops, github, open source, developer]
+
+# Extra keywords that add up to +45% on top of topic weights (each distinct hit +15%).
+boost_keywords:
+  - launch
+  - open-source
+  - "show hn"
+  - side project
+
+# Items containing any of these are dropped before ranking.
+stopwords:
+  - hiring
+  - webinar
+  - giveaway
+  - sponsored
+  - conference ticket
+  - stock price
+  - quarterly results
+
+# Boost / mute by source id (from sources.json). Missing = 1.0, 0 = muted.
+source_weights:
+  producthunt: 1.2
+  showhn: 1.3
+  github_trending_daily: 1.4
+  github_trending_weekly: 1.2
+  betalist: 1.0
+
+# Max candidates taken from one source per feed, so large feeds do not drown the rest.
+per_source_cap:
+  temka: 6
+  news: 6
+  trend: 4
+  repo: 30
+
+# Preference for newer items: an item loses half of its freshness score every N hours.
+freshness_half_life_hours: 36

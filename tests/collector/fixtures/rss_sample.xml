@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+     xmlns:content="http://purl.org/rss/1.0/modules/content/"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>Example Startup Feed</title>
+    <link>https://example.com/</link>
+    <item>
+      <title>Acme Notes: an AI notebook for teams</title>
+      <link>https://example.com/posts/acme-notes?utm_source=rss</link>
+      <pubDate>Mon, 05 Jan 2026 10:30:00 +0000</pubDate>
+      <dc:creator>Jane Doe</dc:creator>
+      <description><![CDATA[<p>Acme Notes turns meetings into <b>searchable</b> notes.</p><a href="https://example.com/d">Discussion</a>]]></description>
+      <content:encoded><![CDATA[<p>Long form: Acme Notes turns meetings into searchable notes.</p><img src="https://cdn.example.com/inline.jpg" alt="">]]></content:encoded>
+      <media:thumbnail url="https://cdn.example.com/acme.png" />
+    </item>
+    <item>
+      <title>Podcast episode 42</title>
+      <guid>https://example.com/podcast/42</guid>
+      <pubDate>Tue, 06 Jan 2026 08:00:00 GMT</pubDate>
+      <description>Audio only item without a link element.</description>
+      <enclosure url="https://cdn.example.com/ep42.mp3" type="audio/mpeg" length="12345"/>
+    </item>
+    <item>
+      <title>Item without any link</title>
+      <description>Should still be parsed; upsert later drops it.</description>
+    </item>
+  </channel>
+</rss>

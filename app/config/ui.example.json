@@ -1,0 +1,9 @@
+{
+  "brand": "Trend Radar",
+  "lang": "en",
+  "dailyLimit": 12,
+  "regions": {
+    "local": { "en": "Home", "ru": "Дома" },
+    "world": { "en": "World", "ru": "Мир" }
+  }
+}

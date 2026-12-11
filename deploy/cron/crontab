@@ -1,0 +1,4 @@
+# Collector schedule (container time zone = TZ). Jobs run as www-data so the PHP container can read/write the same DB.
+# m  h   dom mon dow  command
+17   */3 *   *   *    su-exec www-data python3 /app/collector/collect.py >/proc/1/fd/1 2>&1
+45   4   *   *   *    su-exec www-data python3 /app/collector/collect.py --github >/proc/1/fd/1 2>&1

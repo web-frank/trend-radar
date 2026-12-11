@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<rss version="2.0"><channel>
+<item>
+  <title>Broken &nbsp; feed item & unescaped ampersand</title>
+  <link>https://example.net/broken-1</link>
+  <description>Entities like &nbsp; are not valid XML, so ElementTree fails and the regex fallback is used.</description>
+  <pubDate>Wed, 07 Jan 2026 09:00:00 +0000</pubDate>
+</item>
+<item>
+  <title>Second broken item</title>
+  <link>https://example.net/broken-2</link>
+</item>
+</channel></rss>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Example Blog</title>
+  <entry>
+    <title>Notes on small models</title>
+    <link rel="self" href="https://blog.example.org/feed/1"/>
+    <link rel="alternate" href="https://blog.example.org/small-models"/>
+    <published>2026-01-04T12:00:00Z</published>
+    <author><name>Sam Writer</name></author>
+    <summary>Why small models are good enough for most tasks.</summary>
+  </entry>
+</feed>

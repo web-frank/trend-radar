@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <title>Trend Radar</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d63f5"/>
+      <stop offset="1" stop-color="#7a4df0"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity=".38"/>
+    </linearGradient>
+  </defs>
+  <!-- full-bleed background: safe for maskable and Apple touch icons -->
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- radar rings -->
+  <g fill="none" stroke="#ffffff" stroke-width="12" stroke-opacity=".38">
+    <circle cx="256" cy="256" r="168"/>
+    <circle cx="256" cy="256" r="112"/>
+    <circle cx="256" cy="256" r="56"/>
+  </g>
+  <!-- sweep -->
+  <path d="M256 256 L256 88 A168 168 0 0 1 374.8 137.2 Z" fill="url(#sweep)"/>
+  <!-- trend line with arrow head -->
+  <g fill="none" stroke="#ffffff" stroke-width="26" stroke-linecap="round" stroke-linejoin="round">
+    <polyline points="156,332 220,268 268,306 352,196"/>
+    <polyline points="306,190 352,196 346,242"/>
+  </g>
+</svg>

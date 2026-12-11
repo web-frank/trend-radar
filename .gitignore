@@ -1,0 +1,46 @@
+# Secrets and local config
+.env
+.env.local
+*.pem
+id_ed25519*
+/auth/
+private/
+
+# Runtime data
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+/data/
+backups/
+app/data/img/
+app/data/cards.json
+!app/data/demo-cards.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Node (if ever added)
+node_modules/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Collector work output
+work/
+candidates-*.json
+cards-*.json
+
+# Personal curation config (copy of config/interests.example.yaml)
+config/interests.yaml
+config/interests.yml
+config/interests.json

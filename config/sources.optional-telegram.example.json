@@ -1,0 +1,26 @@
+[
+  {
+    "id": "tg_vk_ads",
+    "name": "VK Ads (Telegram)",
+    "section": "news",
+    "kind": "telegram",
+    "url": "https://t.me/s/vk_ads",
+    "region": "ru",
+    "lang": "ru",
+    "where": "any",
+    "rubric": "Telegram and VK",
+    "note": "Public channel scraped via the t.me/s/ web preview. Example only."
+  },
+  {
+    "id": "tg_durov",
+    "name": "Pavel Durov (Telegram)",
+    "section": "news",
+    "kind": "telegram",
+    "url": "https://t.me/s/durov",
+    "region": "world",
+    "lang": "ru",
+    "where": "any",
+    "rubric": "Telegram and VK",
+    "note": "Public channel scraped via the t.me/s/ web preview. Example only."
+  }
+]

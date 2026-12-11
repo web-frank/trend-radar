@@ -1,0 +1,5 @@
+[
+  {"id": "acme/tiny-llm-7b", "likes": 321, "tags": ["text-generation", "transformers", "en"], "createdAt": "2026-01-03T10:00:00.000Z"},
+  {"modelId": "someone/old-style-id", "likes": 5, "tags": [], "createdAt": "2026-01-04T10:00:00.000Z"},
+  {"likes": 1}
+]

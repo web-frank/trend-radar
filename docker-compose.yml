@@ -1,0 +1,65 @@
+# Trend Radar — one command:  docker compose up -d   then open http://localhost:8080 and set a PIN.
+#   nginx      static app (app/) + PHP routing, auth-gated
+#   php        php-fpm running public/*.php (API, login, passkeys)
+#   collector  cron sidecar that fills the SQLite archive from the sources in collector/sources.json
+name: trend-radar
+
+x-common-env: &common-env
+  TZ: ${TZ:-UTC}
+
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    depends_on: [php]
+    ports:
+      - "${APP_PORT:-8080}:80"
+    environment:
+      APP_HOST: ${APP_HOST:-_}
+      TRUSTED_PROXY: ${TRUSTED_PROXY:-127.0.0.1}
+    volumes:
+      - ./deploy/nginx/default.conf.template:/etc/nginx/templates/default.conf.template:ro
+      - ./deploy/nginx/security-headers.conf:/etc/nginx/snippets/security-headers.conf:ro
+      - ./deploy/nginx/fastcgi-trend-radar.conf:/etc/nginx/snippets/fastcgi-trend-radar.conf:ro
+      - ./app:/var/www/app:ro
+      - ./public:/var/www/html/public:ro
+    restart: unless-stopped
+
+  php:
+    build:
+      context: .
+      dockerfile: deploy/docker/php.Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *common-env
+      DATA_DIR: /var/lib/trend-radar/data
+      AUTH_DIR: /var/lib/trend-radar/auth
+      APP_ORIGIN: ${APP_ORIGIN:-http://localhost:8080}
+    volumes:
+      - ./php:/var/www/html/php:ro
+      - ./public:/var/www/html/public:ro
+      - ./scripts:/var/www/html/scripts:ro
+      - radar_data:/var/lib/trend-radar/data
+      - radar_auth:/var/lib/trend-radar/auth
+    restart: unless-stopped
+
+  collector:
+    build:
+      context: .
+      dockerfile: deploy/docker/collector.Dockerfile
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *common-env
+      DATA_DIR: /var/lib/trend-radar/data
+      RADAR_DB: /var/lib/trend-radar/data/radar.db
+    volumes:
+      - ./collector:/app/collector:ro
+      - radar_data:/var/lib/trend-radar/data
+    restart: unless-stopped
+
+volumes:
+  radar_data:   # SQLite database (radar.db)
+  radar_auth:   # PIN hash, tokens, passkeys — only mounted into the php container

@@ -1,0 +1,707 @@
+{
+  "demo": true,
+  "version": 1,
+  "note": "Public sample cards for the Trend Radar demo. Links point to the original public pages.",
+  "cards": [
+    {
+      "id": "demo-hn-1",
+      "type": "temka",
+      "title": "Plausible Analytics",
+      "what": "Lightweight, cookie-free web analytics with a one-page dashboard. Open source, available hosted or self-hosted.",
+      "problem": "Mainstream analytics tools are heavy, need consent banners and feel like overkill for small sites.",
+      "audience": "Site owners, indie makers and small teams who care about privacy",
+      "local": "Self-hosting makes it easy to keep data in your own region.",
+      "categories": [
+        "analytics",
+        "privacy"
+      ],
+      "stage": "launched",
+      "who": "B2B",
+      "model": "subscription",
+      "team": "small team",
+      "region": "world",
+      "repeat": 3,
+      "source": "Hacker News (Show HN)",
+      "url": "https://plausible.io",
+      "signal": "Open source"
+    },
+    {
+      "id": "demo-hn-2",
+      "type": "temka",
+      "title": "Cal.com",
+      "what": "Open-source scheduling infrastructure: booking pages, team round-robin, calendar sync and an API you can build on.",
+      "problem": "Back-and-forth emails to find a meeting time, and closed scheduling tools you cannot customise.",
+      "audience": "Freelancers, sales teams and platforms that need embedded booking",
+      "local": "Can be self-hosted and wired to local calendars and payment providers.",
+      "categories": [
+        "scheduling",
+        "productivity"
+      ],
+      "stage": "funded",
+      "who": "B2B",
+      "model": "freemium + subscription",
+      "team": "large team",
+      "region": "world",
+      "repeat": 4,
+      "source": "Hacker News (Show HN)",
+      "url": "https://cal.com",
+      "signal": "Open source"
+    },
+    {
+      "id": "demo-hn-3",
+      "type": "temka",
+      "title": "PostHog",
+      "what": "Open-source product analytics suite: events, funnels, session replay, feature flags and A/B tests in one place.",
+      "problem": "Product teams stitch together five tools to understand how people use their app.",
+      "audience": "Product and engineering teams at startups",
+      "local": "Self-hosting option helps with data residency requirements.",
+      "categories": [
+        "analytics",
+        "developer tools"
+      ],
+      "stage": "funded",
+      "who": "Developers",
+      "model": "usage-based",
+      "team": "large team",
+      "region": "world",
+      "repeat": 5,
+      "source": "Hacker News (Show HN)",
+      "url": "https://posthog.com",
+      "signal": "Open source"
+    },
+    {
+      "id": "demo-hn-4",
+      "type": "temka",
+      "title": "Supabase",
+      "what": "Open-source backend built on Postgres: database, auth, storage, realtime and edge functions behind one dashboard.",
+      "problem": "Setting up a backend for a prototype takes days before you write any product code.",
+      "audience": "Indie developers and startups building web and mobile apps",
+      "local": "Self-hostable stack; the managed service has several regions.",
+      "categories": [
+        "developer tools",
+        "backend"
+      ],
+      "stage": "funded",
+      "who": "Developers",
+      "model": "freemium + usage-based",
+      "team": "large team",
+      "region": "world",
+      "repeat": 5,
+      "source": "Hacker News (Show HN)",
+      "url": "https://supabase.com",
+      "signal": "Open source"
+    },
+    {
+      "id": "demo-hn-5",
+      "type": "temka",
+      "title": "Dropbox, the famous first thread",
+      "what": "The 2007 \"My YC app: Dropbox\" thread, where an early demo met sceptical comments. A classic reminder of how first impressions can miss a huge market.",
+      "problem": "A file that is always in sync across all your devices without USB sticks or emailing yourself.",
+      "audience": "Anyone who works across several computers",
+      "local": "The core idea (sync + share) still has local variants worth studying.",
+      "categories": [
+        "storage",
+        "lessons"
+      ],
+      "stage": "launched",
+      "who": "B2C",
+      "model": "freemium",
+      "team": "small team",
+      "region": "world",
+      "repeat": 2,
+      "source": "Hacker News (Show HN)",
+      "url": "https://news.ycombinator.com/item?id=8863",
+      "wildcard": true,
+      "reason": "An old thread, but a great exercise in judging an idea beyond the first impression."
+    },
+    {
+      "id": "demo-web-1",
+      "type": "temka",
+      "title": "Raycast",
+      "what": "A keyboard-driven launcher for macOS with an extension store for search, snippets, window management and developer actions.",
+      "problem": "Switching between apps and tabs for small repetitive tasks breaks focus.",
+      "audience": "Developers, designers and power users on Mac",
+      "local": "Extensions are written in TypeScript, so local services can be added by the community.",
+      "categories": [
+        "productivity",
+        "developer tools"
+      ],
+      "stage": "funded",
+      "who": "Prosumers",
+      "model": "freemium + subscription",
+      "team": "small team",
+      "region": "world",
+      "repeat": 4,
+      "source": "Public web",
+      "url": "https://www.raycast.com"
+    },
+    {
+      "id": "demo-web-2",
+      "type": "temka",
+      "title": "Linear",
+      "what": "An issue tracker built around speed and keyboard shortcuts, with cycles, roadmaps and clean integrations.",
+      "problem": "Traditional issue trackers are slow and cluttered, so teams stop trusting them.",
+      "audience": "Software teams that want a calm planning tool",
+      "local": "Mostly language-agnostic, so it fits any market.",
+      "categories": [
+        "productivity",
+        "project management"
+      ],
+      "stage": "funded",
+      "who": "B2B",
+      "model": "subscription",
+      "team": "large team",
+      "region": "world",
+      "repeat": 4,
+      "source": "Public web",
+      "url": "https://linear.app"
+    },
+    {
+      "id": "demo-web-3",
+      "type": "temka",
+      "title": "Gumroad",
+      "what": "A simple way for creators to sell digital products, memberships and courses directly to their audience.",
+      "problem": "Creators need payments, delivery and email in one place without building a shop.",
+      "audience": "Writers, designers, developers and educators",
+      "local": "Check payout and tax support in your country before copying the model.",
+      "categories": [
+        "creator economy",
+        "e-commerce"
+      ],
+      "stage": "launched",
+      "who": "B2C",
+      "model": "revenue share",
+      "team": "solo",
+      "region": "world",
+      "repeat": 2,
+      "source": "Public web",
+      "url": "https://gumroad.com"
+    },
+    {
+      "id": "demo-news-1",
+      "type": "news",
+      "title": "Building effective agents",
+      "summary": "Anthropic shares what worked in real agent projects: start with simple, composable patterns, separate fixed workflows from open-ended agents, and add complexity only when it pays off.",
+      "rubric": "AI",
+      "platform": "Anthropic",
+      "kind": "guide",
+      "for": "builders",
+      "urgency": "evergreen",
+      "lang": "en",
+      "importance": 5,
+      "action": "Pick one workflow in your product and try the simplest pattern from the article first.",
+      "source": "Anthropic",
+      "url": "https://www.anthropic.com/research/building-effective-agents"
+    },
+    {
+      "id": "demo-news-2",
+      "type": "news",
+      "title": "Model Context Protocol",
+      "summary": "An open protocol for connecting AI applications to tools and data sources through a common interface, with specification, SDKs and a server list.",
+      "rubric": "AI",
+      "platform": "Docs",
+      "kind": "spec",
+      "for": "developers",
+      "urgency": "watch",
+      "lang": "en",
+      "importance": 4,
+      "action": "Wrap one internal data source as an MCP server and test it from an AI client.",
+      "source": "modelcontextprotocol.io",
+      "url": "https://modelcontextprotocol.io"
+    },
+    {
+      "id": "demo-news-3",
+      "type": "news",
+      "title": "Choose Boring Technology",
+      "summary": "A talk on spending your \"innovation tokens\" carefully: use well-understood tools for most of the stack and save novelty for what differentiates your product.",
+      "rubric": "Engineering",
+      "platform": "Talk",
+      "kind": "talk",
+      "for": "founders",
+      "urgency": "evergreen",
+      "lang": "en",
+      "importance": 4,
+      "action": "List the tools in your stack and mark where novelty actually pays for itself.",
+      "source": "boringtechnology.club",
+      "url": "https://boringtechnology.club"
+    },
+    {
+      "id": "demo-news-4",
+      "type": "news",
+      "title": "Stack Overflow Developer Survey",
+      "summary": "The annual large-scale survey of how developers work: languages, tools, AI usage, salaries and job satisfaction.",
+      "rubric": "Industry",
+      "platform": "Survey",
+      "kind": "report",
+      "for": "everyone",
+      "urgency": "yearly",
+      "lang": "en",
+      "importance": 3,
+      "action": "Compare your own stack with the survey to spot what is rising or fading.",
+      "source": "Stack Overflow",
+      "url": "https://survey.stackoverflow.co"
+    },
+    {
+      "id": "demo-news-5",
+      "type": "news",
+      "title": "Do Things that Don't Scale",
+      "summary": "Paul Graham explains why early startups should do unscalable work, such as recruiting users by hand, to learn what people actually want.",
+      "rubric": "Startups",
+      "platform": "Essay",
+      "kind": "essay",
+      "for": "founders",
+      "urgency": "evergreen",
+      "lang": "en",
+      "importance": 5,
+      "action": "Pick one manual thing you can do for your first ten users this week.",
+      "source": "paulgraham.com",
+      "url": "https://paulgraham.com/ds.html"
+    },
+    {
+      "id": "demo-news-6",
+      "type": "news",
+      "title": "Web Almanac",
+      "summary": "HTTP Archive's yearly report on the state of the web, with chapters on JavaScript, CSS, performance, security, SEO and more, backed by crawl data.",
+      "rubric": "Web",
+      "platform": "Report",
+      "kind": "report",
+      "for": "developers",
+      "urgency": "yearly",
+      "lang": "en",
+      "importance": 3,
+      "action": "Read the chapter closest to your product and check one assumption against the data.",
+      "source": "HTTP Archive",
+      "url": "https://almanac.httparchive.org",
+      "wildcard": true,
+      "reason": "Outside your usual feed, but data-driven and full of surprises."
+    },
+    {
+      "id": "demo-trend-1",
+      "type": "trend",
+      "person": "Paul Graham",
+      "about": "Co-founder of Y Combinator",
+      "platform": "Essay",
+      "title": "How to Get Startup Ideas",
+      "post": "Summary: the best ideas tend to come from noticing problems in your own life, and from building things that seem interesting and a bit odd rather than hunting for an idea directly.",
+      "insight": "Keep a log of everyday annoyances: it is a better idea source than brainstorming.",
+      "topics": [
+        "startups",
+        "ideas"
+      ],
+      "lang": "en",
+      "source": "Essay",
+      "url": "https://paulgraham.com/startupideas.html"
+    },
+    {
+      "id": "demo-trend-2",
+      "type": "trend",
+      "person": "Rich Sutton",
+      "about": "Reinforcement learning researcher",
+      "platform": "Essay",
+      "title": "The Bitter Lesson",
+      "post": "Summary: over decades of AI research, general methods that scale with computation have beaten approaches built on hand-crafted human knowledge.",
+      "insight": "Bet on approaches that get better as compute and data get cheaper.",
+      "topics": [
+        "AI",
+        "research"
+      ],
+      "lang": "en",
+      "source": "Essay",
+      "url": "http://www.incompleteideas.net/IncIdeas/BitterLesson.html"
+    },
+    {
+      "id": "demo-trend-3",
+      "type": "trend",
+      "person": "Andrej Karpathy",
+      "about": "AI researcher and educator",
+      "platform": "Blog",
+      "title": "Software 2.0",
+      "post": "Summary: neural networks can be seen as a new kind of software where the \"code\" is learned weights and the programmer curates data and objectives.",
+      "insight": "Think about which parts of your product could be learned from data instead of coded by hand.",
+      "topics": [
+        "AI",
+        "software"
+      ],
+      "lang": "en",
+      "source": "Blog",
+      "url": "https://karpathy.medium.com/software-2-0-a64152b37c35",
+      "wildcard": true,
+      "reason": "A few years old, still a useful mental model for AI products."
+    },
+    {
+      "id": "demo-trend-4",
+      "type": "trend",
+      "person": "Patrick McKenzie",
+      "about": "Writes about software, business and finance",
+      "platform": "Blog",
+      "title": "Don't Call Yourself A Programmer",
+      "post": "Summary: career advice arguing that engineers become more valuable when they can connect their work to revenue and communicate with the people who pay for it.",
+      "insight": "Describe your last project in terms of money earned or saved, not technologies used.",
+      "topics": [
+        "career",
+        "business"
+      ],
+      "lang": "en",
+      "source": "Blog",
+      "url": "https://www.kalzumeus.com/2011/10/28/dont-call-yourself-a-programmer/"
+    },
+    {
+      "id": "demo-trend-5",
+      "type": "trend",
+      "person": "Ink & Switch",
+      "about": "Independent research lab",
+      "platform": "Essay",
+      "title": "Local-first software",
+      "post": "Summary: an essay on apps that keep data on your device, work offline and sync between devices, while keeping collaboration and user ownership of data.",
+      "insight": "Offline-first behaviour is a feature users notice: test your app in airplane mode.",
+      "topics": [
+        "local-first",
+        "architecture"
+      ],
+      "lang": "en",
+      "source": "Essay",
+      "url": "https://www.inkandswitch.com/essay/local-first/"
+    },
+    {
+      "id": "demo-trend-6",
+      "type": "trend",
+      "person": "Simon Willison",
+      "about": "Co-creator of Django, writes about LLMs",
+      "platform": "Blog",
+      "title": "simonwillison.net",
+      "post": "Summary: a long-running blog with practical experiments, tools and notes on working with large language models and data.",
+      "insight": "Following one practitioner closely beats skimming many hot takes.",
+      "topics": [
+        "AI",
+        "tools"
+      ],
+      "lang": "en",
+      "source": "Blog",
+      "url": "https://simonwillison.net"
+    },
+    {
+      "id": "demo-gh-1",
+      "type": "repo",
+      "repo": "ollama/ollama",
+      "title": "Ollama",
+      "what": "Run large language models locally with a single command and a simple model library.",
+      "why": "It removed the setup pain of running models on a laptop.",
+      "lesson": "Make the first run take one command.",
+      "idea": "Wrap a local model behind a tiny internal tool for your team.",
+      "lang": "Go",
+      "topics": [
+        "AI",
+        "local models"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/ollama/ollama"
+    },
+    {
+      "id": "demo-gh-2",
+      "type": "repo",
+      "repo": "immich-app/immich",
+      "title": "Immich",
+      "what": "Self-hosted photo and video backup with mobile apps and a familiar timeline interface.",
+      "why": "It matched a popular cloud product closely while keeping data under your control.",
+      "lesson": "Copy the UX people already know, change who owns the data.",
+      "idea": "Offer a managed hosting service for a self-hosted favourite.",
+      "lang": "TypeScript",
+      "topics": [
+        "self-hosted",
+        "photos"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/immich-app/immich"
+    },
+    {
+      "id": "demo-gh-3",
+      "type": "repo",
+      "repo": "astral-sh/uv",
+      "title": "uv",
+      "what": "An extremely fast Python package and project manager written in Rust.",
+      "why": "Speed you can feel on the first run, and one tool replacing several.",
+      "lesson": "Pick a boring, slow daily task and make it ten times faster.",
+      "idea": "Find a slow tool in your ecosystem and rebuild its core.",
+      "lang": "Rust",
+      "topics": [
+        "Python",
+        "developer tools"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/astral-sh/uv"
+    },
+    {
+      "id": "demo-gh-4",
+      "type": "repo",
+      "repo": "pocketbase/pocketbase",
+      "title": "PocketBase",
+      "what": "An open-source backend in a single file: embedded SQLite, auth, realtime and an admin UI.",
+      "why": "Almost zero setup, so a prototype backend is ready in minutes.",
+      "lesson": "Ship as one binary to remove deployment friction.",
+      "idea": "Package a niche vertical backend as a single downloadable file.",
+      "lang": "Go",
+      "topics": [
+        "backend",
+        "self-hosted"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/pocketbase/pocketbase"
+    },
+    {
+      "id": "demo-gh-5",
+      "type": "repo",
+      "repo": "n8n-io/n8n",
+      "title": "n8n",
+      "what": "A workflow automation platform with a visual editor, hundreds of integrations and a self-host option.",
+      "why": "It connected the long tail of apps and let people extend it with code.",
+      "lesson": "A visual builder plus an escape hatch to code serves both audiences.",
+      "idea": "Sell ready-made workflow packs for one specific industry.",
+      "lang": "TypeScript",
+      "topics": [
+        "automation",
+        "workflows"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/n8n-io/n8n"
+    },
+    {
+      "id": "demo-gh-6",
+      "type": "repo",
+      "repo": "excalidraw/excalidraw",
+      "title": "Excalidraw",
+      "what": "A virtual whiteboard for sketching diagrams with a hand-drawn look, shareable by link.",
+      "why": "Zero sign-up, instant sharing and a friendly aesthetic that lowers the bar to draw.",
+      "lesson": "Remove sign-up from the first minute of use.",
+      "idea": "Embed a whiteboard into your product docs or support flow.",
+      "lang": "TypeScript",
+      "topics": [
+        "design",
+        "collaboration"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/excalidraw/excalidraw",
+      "wildcard": true,
+      "reason": "Not your usual topic, but a masterclass in a delightfully simple product."
+    },
+    {
+      "id": "demo-gh-7",
+      "type": "repo",
+      "repo": "microsoft/markitdown",
+      "title": "MarkItDown",
+      "what": "A Python tool that converts documents such as PDF and Office files into Markdown for LLM pipelines.",
+      "why": "It solves the unglamorous first step of almost every document-AI project.",
+      "lesson": "Solve the plumbing problem everyone hits first.",
+      "idea": "Build a hosted converter for one painful file format.",
+      "lang": "Python",
+      "topics": [
+        "AI",
+        "documents"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/microsoft/markitdown"
+    },
+    {
+      "id": "demo-gh-8",
+      "type": "repo",
+      "repo": "Aider-AI/aider",
+      "title": "Aider",
+      "what": "AI pair programming in your terminal that edits files in your local git repository.",
+      "why": "It fits the existing developer workflow: terminal, git and your own editor.",
+      "lesson": "Meet users inside the tools they already use.",
+      "idea": "Create a coding assistant specialised for one framework.",
+      "lang": "Python",
+      "topics": [
+        "AI",
+        "developer tools"
+      ],
+      "source": "GitHub",
+      "url": "https://github.com/Aider-AI/aider"
+    },
+    {
+      "id": "demo-ref-insight-1",
+      "type": "insight",
+      "title": "Small bets beat one big plan",
+      "text": "Three of this week's startup cards began as a weekend experiment and found demand before any funding. Cheap tests tell you more than a long plan.",
+      "action": "Pick one idea from your Base and write the smallest test you could run in two days.",
+      "topics": [
+        "experiments",
+        "startups"
+      ],
+      "reason": "Pattern across several liked startup cards",
+      "kind": "startup",
+      "method": "small bets",
+      "first_step": "Write the smallest test you could run in two days.",
+      "scores": {
+        "new_world": 3,
+        "doable": 4,
+        "fit": 4
+      }
+    },
+    {
+      "id": "demo-ref-insight-2",
+      "type": "insight",
+      "title": "Distribution is a feature",
+      "text": "Many of the repos and products you liked ship with a built-in way to spread: a share link, an embeddable widget, a public template gallery.",
+      "action": "List one place where your own project could be shared by the people who use it.",
+      "topics": [
+        "growth",
+        "distribution"
+      ],
+      "reason": "Common thread in liked GitHub cards",
+      "kind": "trend",
+      "method": "built-in sharing",
+      "first_step": "List one place where users could share your project.",
+      "scores": {
+        "new_world": 3,
+        "doable": 4,
+        "fit": 3
+      }
+    },
+    {
+      "id": "demo-ref-insight-3",
+      "type": "insight",
+      "title": "Boring niches pay on time",
+      "text": "The most durable ideas in your Base serve unglamorous workflows: scheduling, invoices, analytics. Pain is easier to find where nobody brags.",
+      "action": "Write down one dull workflow you or a friend repeat every week.",
+      "topics": [
+        "niches",
+        "b2b"
+      ],
+      "reason": "Based on your liked startup cards",
+      "kind": "economics",
+      "method": "boring niche",
+      "first_step": "Write down one dull workflow you repeat every week.",
+      "scores": {
+        "new_world": 2,
+        "doable": 5,
+        "fit": 4
+      }
+    },
+    {
+      "id": "demo-ref-sales-1",
+      "type": "sales",
+      "title": "Lead with their problem, not your feature",
+      "text": "Open the next conversation with one sentence about the customer's situation, then ask a question. Describe the product only after they confirm the problem is real.",
+      "script": "\"Teams like yours often lose a day a week to X. Is that true for you?\"",
+      "action": "Rewrite the first two lines of your pitch so they start with the customer.",
+      "kind": "Pitch",
+      "fact": "Conversations that start with the customer problem tend to go further than feature tours."
+    },
+    {
+      "id": "demo-ref-self-1",
+      "type": "self",
+      "title": "What did I avoid this week?",
+      "text": "Avoided tasks are usually the ones that matter. Name one without judging it.",
+      "question": "Which task did I keep moving to tomorrow, and what is the smallest first step?",
+      "action": "Do that first step before opening any feeds.",
+      "theme": "Focus"
+    },
+    {
+      "id": "demo-ref-fear-1",
+      "type": "fear",
+      "title": "\"It is not ready to show\"",
+      "text": "Fear of sharing unfinished work. Almost everything you admire was first shown in a rough state.",
+      "reframe": "Feedback on a rough draft is cheaper than polish on the wrong thing.",
+      "action": "Show one unfinished thing to one person today.",
+      "kind": "Shipping",
+      "options": [
+        "Yes, often",
+        "Sometimes",
+        "Rarely"
+      ],
+      "why": "Common blocker for solo makers"
+    },
+    {
+      "id": "demo-ref-fear-2",
+      "type": "fear",
+      "title": "\"Someone already built this\"",
+      "text": "Fear that the space is taken. Existing products prove demand and leave gaps in price, niche and local fit.",
+      "reframe": "Competition is evidence of a market, not a closed door.",
+      "action": "Name one group of users the existing product serves badly.",
+      "kind": "Competition",
+      "options": [
+        "Yes, often",
+        "Sometimes",
+        "Rarely"
+      ],
+      "why": "Common blocker when picking an idea"
+    },
+    {
+      "id": "demo-ref-quote-1",
+      "type": "quote",
+      "title": "Make something people want",
+      "text": "Make something people want.",
+      "author": "Y Combinator motto",
+      "takeaway": "Check wanting before building: talk to five potential users first.",
+      "kind": "Startups",
+      "about": "Startup accelerator motto",
+      "today": "Talk to one potential user before building."
+    },
+    {
+      "id": "demo-ref-quote-2",
+      "type": "quote",
+      "title": "Do things that don't scale",
+      "text": "Do things that don't scale.",
+      "author": "Paul Graham (essay title)",
+      "takeaway": "Early on, manual effort is a way to learn, not a flaw.",
+      "kind": "Startups",
+      "about": "Essay",
+      "today": "Do one manual step by hand today."
+    },
+    {
+      "id": "demo-ref-great-1",
+      "type": "great",
+      "title": "You kept the habit going",
+      "text": "You reviewed your cards several days in a row. A steady habit matters more than a perfect day.",
+      "action": "Keep the same time slot tomorrow.",
+      "person": "Your habit",
+      "about": "Daily review",
+      "lesson": "Keep the same time slot tomorrow."
+    },
+    {
+      "id": "demo-ref-great-2",
+      "type": "great",
+      "title": "You said no to noise",
+      "text": "Rejecting cards fast is a skill: it keeps attention for the few ideas worth a real test.",
+      "action": "Pick one liked card and act on it this week.",
+      "person": "Your filter",
+      "about": "Fast rejection",
+      "lesson": "Pick one liked card and act on it this week."
+    }
+  ],
+  "reflection": [
+    {
+      "week": "2026-W46",
+      "title": "Week in review",
+      "summary": "You liked mostly small, self-hostable products and skipped generic AI news. The strongest signal was interest in tools a single person can ship in a weekend.",
+      "wins": [
+        "Reviewed cards on five days",
+        "Turned one liked idea into a goal"
+      ],
+      "gaps": [
+        "No note written on liked cards",
+        "Two goals untouched for a week"
+      ],
+      "focus": [
+        "Test one idea with a real user",
+        "Write one note per liked card"
+      ]
+    }
+  ],
+  "goals": [
+    {
+      "id": "g-demo-1",
+      "title": "Ship a tiny landing page for one idea",
+      "text": "Pick one liked idea and publish a one-page test this week.",
+      "source": "agent",
+      "created_at": "2026-11-10T09:00:00Z"
+    },
+    {
+      "id": "g-demo-2",
+      "title": "Talk to five potential users",
+      "text": "Short calls, one question: how do you solve this today?",
+      "source": "agent",
+      "created_at": "2026-11-12T09:00:00Z"
+    }
+  ]
+}
